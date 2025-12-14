@@ -10,11 +10,26 @@ Análisis exploratorio y transformación de tres datasets comerciales: ventas, c
 
 - **Datasets**: 3 archivos CSV con información de ventas, clientes y marketing
 - **Notebook**: Análisis completo en Jupyter con las siguientes etapas:
-  1. Carga y exploración inicial de datos
-  2. Control de calidad (detección de nulos y duplicados)
-  3. Limpieza y normalización (formatos, tipos de datos)
-  4. Transformación (identificación de productos top 20%)
-  5. Agregación (análisis por categorías)
+
+  **Etapa 1: Recopilación y Preparación**
+  1. Carga de datos
+  2. Análisis exploratorio inicial
+  3. Control de calidad
+
+  **Etapa 2: Preprocesamiento y Limpieza**
+  4. Limpieza de datos
+  5. Transformación de datos
+  6. Agregación por categorías
+
+  **Etapa 3: Análisis de Datos**
+  7. Estadística descriptiva
+  8. EDA con visualizaciones
+  9. Análisis de correlación
+  10. Consolidación de hallazgos
+
+  **Etapa 4: Visualización**
+  11. Gráficos con Matplotlib
+  12. Visualizaciones avanzadas con Seaborn
 
 ## Ejecución
 
@@ -32,6 +47,8 @@ El notebook está configurado para ejecutarse tanto en **local** como en **Googl
 - Python 3
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
 - Jupyter Notebook
 
 ---
